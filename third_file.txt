@@ -1,1 +1,2 @@
 this is a new line in my file
+other new thing
